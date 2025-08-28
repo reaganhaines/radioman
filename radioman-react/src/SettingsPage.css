@@ -1,0 +1,77 @@
+.prompt-panel form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 98vh;
+}
+
+.settings-input {
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    width: 60vw;
+}
+
+.settings-input textarea {
+    overflow: "hidden";
+    resize: none;
+    flex-grow: 1;
+    border: 1px solid black;
+    border-radius: 1.5em;
+    padding: 1em;
+}
+
+.settings-input textarea:focus {
+    outline:none;
+}
+
+.dropdown {
+    display:flex;
+    position: relative;
+    height:100%;
+}
+
+.dropdown button {
+    margin-left: 1em;
+    border-radius: 2em;
+    width: 15vw;
+}
+
+.dropdown ul {
+    position: absolute;
+
+    list-style-type: none;
+    margin: 5px 0;
+    padding: 0;
+
+    border: 1px solid grey;
+    width: 150px;
+    top:5.5em;
+    left: 2em;
+}
+
+.dropdown li {
+    margin: 0;
+
+    background-color: white;
+    }
+
+.dropdown li:hover {
+    background-color: lightgray;
+}
+
+.dropdown li  button {
+    width: 100%;
+    height: 100%;
+    text-align: left;
+
+    background: none;
+    color: inherit;
+    border: none;
+    padding: 5px;
+    margin: 0;
+    font: inherit;
+    cursor: pointer;
+}
